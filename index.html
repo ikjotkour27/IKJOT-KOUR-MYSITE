@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ikjot Kour — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- Noise overlay -->
+<div class="noise"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">IK<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" class="mob-link">About</a></li>
+    <li><a href="#experience" class="mob-link">Experience</a></li>
+    <li><a href="#projects" class="mob-link">Projects</a></li>
+    <li><a href="#skills" class="mob-link">Skills</a></li>
+    <li><a href="#contact" class="mob-link">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+
+  <div class="hero-content">
+    <div class="hero-label reveal-up delay-0">
+      <span class="status-dot"></span> Available for opportunities
+    </div>
+    <h1 class="hero-name reveal-up delay-1">
+      <span class="line">Ikjot</span>
+      <span class="line italic">Kour</span>
+    </h1>
+    <p class="hero-tagline reveal-up delay-2">
+      Full-Stack Developer · ML Enthusiast · NIT Srinagar
+    </p>
+    <p class="hero-sub reveal-up delay-3">
+      Building performant digital products with clean code,<br>
+      modern stacks, and a sharp eye for detail.
+    </p>
+    <div class="hero-actions reveal-up delay-4">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-ghost">Get in Touch</a>
+    </div>
+
+    <div class="hero-stats reveal-up delay-5">
+      <div class="stat"><span class="stat-num" data-count="8.98">0</span><span class="stat-label">CGPA</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-count="150">0</span><span>+</span><span class="stat-label">LeetCode</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Internships</span></div>
+    </div>
+  </div>
+
+  <div class="hero-image-wrap reveal-fade delay-2">
+    <div class="hero-img-border"></div>
+    <img src="photo.png" alt="Ikjot Kour" class="hero-img" />
+    <div class="hero-img-glow"></div>
+    <div class="floating-badge badge1">React.js</div>
+    <div class="floating-badge badge2">Node.js</div>
+    <div class="floating-badge badge3">MongoDB</div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="section-inner">
+    <div class="section-tag reveal-up">About</div>
+    <div class="about-grid">
+      <div class="about-text reveal-up delay-1">
+        <h2 class="section-heading">Crafting experiences<br><em>that matter</em></h2>
+        <p>I'm a B.Tech Information Technology student at NIT Srinagar with a CGPA of 8.98. I build scalable full-stack web applications and have experience with machine learning pipelines and AI systems.</p>
+        <p>From architecting MERN stack platforms to building RAG AI systems — I love tackling complex problems with clean, efficient code. I've interned at Accenture, Zetawa-Dark, Curve Electric, and DIAT Pune (ML Research).</p>
+        <div class="about-links">
+          <a href="mailto:ikjotkour.27@gmail.com" class="inline-link">✉ ikjotkour.27@gmail.com</a>
+          <a href="tel:+917006154937" class="inline-link">📞 +91 7006154937</a>
+        </div>
+      </div>
+      <div class="about-card reveal-fade delay-2">
+        <div class="card-inner">
+          <div class="card-row"><span class="card-key">Degree</span><span class="card-val">B.Tech IT</span></div>
+          <div class="card-row"><span class="card-key">Institute</span><span class="card-val">NIT Srinagar</span></div>
+          <div class="card-row"><span class="card-key">CGPA</span><span class="card-val highlight">8.98</span></div>
+          <div class="card-row"><span class="card-key">Status</span><span class="card-val"><span class="status-dot"></span> Available</span></div>
+          <div class="card-row"><span class="card-key">Focus</span><span class="card-val">Full-Stack + ML</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section experience-section" id="experience">
+  <div class="section-inner">
+    <div class="section-tag reveal-up">Experience</div>
+    <h2 class="section-heading reveal-up delay-1">Where I've<br><em>worked</em></h2>
+
+    <div class="timeline">
+      <div class="timeline-item reveal-left delay-0">
+        <div class="tl-meta">
+          <span class="tl-date">May 2026 – Jul 2026</span>
+          <span class="tl-type upcoming">Upcoming</span>
+        </div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <h3>AEH Intern</h3>
+            <span class="tl-company">Accenture</span>
+          </div>
+          <ul class="tl-bullets">
+            <li>Selected for summer internship program based on technical and problem-solving skills.</li>
+          </ul>
+          <div class="tl-tags"><span>Accenture</span><span>Upcoming</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-left delay-1">
+        <div class="tl-meta">
+          <span class="tl-date">Jul 2025 – Sep 2025</span>
+        </div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <h3>SDE Intern</h3>
+            <span class="tl-company">Zetawa-Dark · Remote</span>
+          </div>
+          <ul class="tl-bullets">
+            <li>Architected a full-stack platform using Node.js, React.js, and MongoDB.</li>
+            <li>Built responsive UI with cross-browser compatibility and SEO optimization.</li>
+            <li>Collaborated on feature development, code reviews, and Git workflows.</li>
+          </ul>
+          <div class="tl-tags"><span>Node.js</span><span>React.js</span><span>MongoDB</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-left delay-2">
+        <div class="tl-meta">
+          <span class="tl-date">May 2025 – Jul 2025</span>
+        </div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <h3>Web Development Intern</h3>
+            <span class="tl-company">Curve Electric · Remote</span>
+          </div>
+          <ul class="tl-bullets">
+            <li>Optimized frontend code achieving <strong>15% improvement</strong> in page load time.</li>
+            <li>Integrated metadata and analytics for performance monitoring and SEO.</li>
+            <li>Implemented scalable, brand-aligned UI solutions with design team.</li>
+          </ul>
+          <div class="tl-tags"><span>Frontend</span><span>SEO</span><span>Performance</span></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-left delay-3">
+        <div class="tl-meta">
+          <span class="tl-date">Research</span>
+        </div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <h3>ML Research Intern</h3>
+            <span class="tl-company">DIAT Pune</span>
+          </div>
+          <ul class="tl-bullets">
+            <li>Developed ML pipelines and analyzed datasets to generate insights.</li>
+            <li>Implemented data preprocessing, feature engineering, and model evaluation.</li>
+          </ul>
+          <div class="tl-tags"><span>Python</span><span>ML</span><span>Scikit-Learn</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects-section" id="projects">
+  <div class="section-inner">
+    <div class="section-tag reveal-up">Projects</div>
+    <h2 class="section-heading reveal-up delay-1">Things I've<br><em>built</em></h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal-up delay-0">
+        <div class="project-number">01</div>
+        <div class="project-top">
+          <span class="project-category">Full-Stack · MERN</span>
+          <div class="project-icon">🍕</div>
+        </div>
+        <h3 class="project-title">CLOMATO</h3>
+        <p class="project-desc">Online Food Ordering Platform with separate User and Admin panels. Secure JWT auth, Stripe payments, RESTful APIs.</p>
+        <div class="project-tech">
+          <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Stripe</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ JWT + bcrypt auth</div>
+          <div class="ph-item">✓ Stripe payment gateway</div>
+          <div class="ph-item">✓ Role-based access</div>
+        </div>
+      </div>
+
+      <div class="project-card reveal-up delay-1 featured">
+        <div class="project-number">02</div>
+        <div class="project-top">
+          <span class="project-category">AI · RAG · Voice</span>
+          <div class="project-icon">🤖</div>
+        </div>
+        <h3 class="project-title">Dr. Ambedkar RAG<br>Backend + Voice API</h3>
+        <p class="project-desc">Retrieval-Augmented Generation system for Dr. B. R. Ambedkar Q&A with voice responses and Unreal Engine integration.</p>
+        <div class="project-tech">
+          <span>FastAPI</span><span>LLM</span><span>Qdrant</span><span>TTS</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ Vector search (Qdrant)</div>
+          <div class="ph-item">✓ .wav voice output</div>
+          <div class="ph-item">✓ Unreal Engine ready</div>
+        </div>
+        <div class="featured-badge">Featured</div>
+      </div>
+
+      <div class="project-card reveal-up delay-2">
+        <div class="project-number">03</div>
+        <div class="project-top">
+          <span class="project-category">Java · Networking</span>
+          <div class="project-icon">🌐</div>
+        </div>
+        <h3 class="project-title">Network Protocol<br>Visualizer</h3>
+        <p class="project-desc">Interactive Java app simulating TCP/IP model layers and line encoding techniques including Manchester and NRZ.</p>
+        <div class="project-tech">
+          <span>Java</span><span>TCP/IP</span><span>Computer Networks</span>
+        </div>
+        <div class="project-highlights">
+          <div class="ph-item">✓ TCP/IP layer simulation</div>
+          <div class="ph-item">✓ 4 encoding techniques</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills-section" id="skills">
+  <div class="section-inner">
+    <div class="section-tag reveal-up">Skills</div>
+    <h2 class="section-heading reveal-up delay-1">Tech <em>stack</em></h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-group reveal-up delay-0">
+        <div class="sg-icon">⚡</div>
+        <h4>Programming</h4>
+        <div class="skill-pills">
+          <span>Java</span><span>JavaScript</span><span>Python</span><span>C</span><span>C++</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up delay-1">
+        <div class="sg-icon">🌐</div>
+        <h4>Web Development</h4>
+        <div class="skill-pills">
+          <span>React.js</span><span>Node.js</span><span>Express.js</span><span>HTML</span><span>CSS</span><span>Tailwind</span><span>Django</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up delay-2">
+        <div class="sg-icon">🗄️</div>
+        <h4>Databases</h4>
+        <div class="skill-pills">
+          <span>MongoDB</span><span>SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up delay-3">
+        <div class="sg-icon">🛠️</div>
+        <h4>Tools & DevOps</h4>
+        <div class="skill-pills">
+          <span>Git</span><span>GitHub</span><span>Docker</span><span>CI/CD</span><span>AWS</span><span>Postman</span><span>Ubuntu</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up delay-0">
+        <div class="sg-icon">🧠</div>
+        <h4>Machine Learning</h4>
+        <div class="skill-pills">
+          <span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Scikit-Learn</span><span>PyTorch</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal-up delay-1">
+        <div class="sg-icon">💻</div>
+        <h4>Core CS</h4>
+        <div class="skill-pills">
+          <span>DSA</span><span>OS</span><span>CN</span><span>DBMS</span><span>COA</span><span>RISC-V</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="leetcode-banner reveal-up delay-2">
+      <div class="lc-left">
+        <span class="lc-icon">🏆</span>
+        <div>
+          <p class="lc-title">LeetCode Practice</p>
+          <p class="lc-sub">Consistent problem solving in Java</p>
+        </div>
+      </div>
+      <div class="lc-right">
+        <span class="lc-count">150+</span>
+        <span class="lc-label">Problems Solved</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-orb"></div>
+    <div class="section-tag reveal-up">Contact</div>
+    <h2 class="section-heading reveal-up delay-1">Let's build<br><em>something great</em></h2>
+    <p class="contact-sub reveal-up delay-2">I'm open to internships, collaborations, and full-time roles. Drop me a line!</p>
+
+    <div class="contact-cards reveal-up delay-3">
+      <a href="mailto:ikjotkour.27@gmail.com" class="contact-card">
+        <div class="cc-icon">✉</div>
+        <div class="cc-info">
+          <span class="cc-label">Email</span>
+          <span class="cc-val">ikjotkour.27@gmail.com</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+      <a href="tel:+917006154937" class="contact-card">
+        <div class="cc-icon">📞</div>
+        <div class="cc-info">
+          <span class="cc-label">Phone</span>
+          <span class="cc-val">+91 7006154937</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+      <a href="https://linkedin.com/in/ikjot-kour" target="_blank" class="contact-card">
+        <div class="cc-icon">in</div>
+        <div class="cc-info">
+          <span class="cc-label">LinkedIn</span>
+          <span class="cc-val">Ikjot Kour</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+      <a href="https://github.com/ikjotkour27" target="_blank" class="contact-card">
+        <div class="cc-icon">⌥</div>
+        <div class="cc-info">
+          <span class="cc-label">GitHub</span>
+          <span class="cc-val">ikjotkour27</span>
+        </div>
+        <div class="cc-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-logo">IK<span class="dot">.</span></span>
+    <span class="footer-copy">© 2026 Ikjot Kour · Built with ♥ and clean code</span>
+    <div class="footer-links">
+      <a href="https://github.com/ikjotkour27" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/ikjot-kour" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
